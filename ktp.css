@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(#2b3838 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ktpcontainer {
+  background: rgb(255, 255, 255);
+  padding: 5px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.ktp {
+  width: 540px;
+  height: 340px;
+  background: url('templatektp.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.ktpheader {
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #000000;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ktpcontent {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  height: calc(100% - 80px);
+  font: 12px 'Arial', sans-serif;
+}
+
+.ktpleft {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.inforow {
+  display: flex;
+  margin-bottom: 0px;
+  align-items: flex-start;
+}
+
+.label {
+  font-weight: bold;
+  min-width: 120px;
+  color: #000000;
+}
+
+.label.nik {
+  min-width: 120px;
+}
+
+.colon {
+  margin: 0 5px;
+  font-weight: bold;
+}
+
+.value {
+  flex: 1;
+  color: #333;
+}
+
+.alamat .label {
+  padding-left: 20px;
+  min-width: 110px;
+  font-size: 11px;
+}
+
+.alamat .colon {
+  margin-left: 15px;
+}
+
+/* FOTO */
+.foto {
+  width: 110px;
+  height: 130px;
+  border: 2px solid #ffffff;
+  background: #000000;
+  border-radius: 0px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lokasi {
+  position: absolute;
+  bottom: 110px;
+  right: 25px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.tandatangan {
+  position: absolute;
+  bottom: 25px;
+  right: 15px;
+  width: 108px;
+  height: 100px;
+}
+
+.tandatangan img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
